@@ -1,0 +1,200 @@
+/* StudentHome.css - Premium Student Dashboard */
+.student-home {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+  background-color: #f0f4f8;
+  /* Softer, cooler gray */
+  font-family: 'Inter', sans-serif;
+}
+
+/* Premium Hero Section */
+.student-hero {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
+  color: white;
+  padding: 80px 20px 100px;
+  /* Extra padding at bottom to overlap cards */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.2);
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+  margin-bottom: -40px;
+  /* Overlap effect */
+  z-index: 10;
+}
+
+.student-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 150%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% -50%, rgba(255, 255, 255, 0.15) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.student-hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 1.5rem 0;
+  color: white;
+  letter-spacing: -0.02em;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.roll-badge {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 0.6rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  letter-spacing: 0.5px;
+  font-size: 0.95rem;
+}
+
+.college-logo-small {
+  width: 90px;
+  height: 90px;
+  background: white;
+  border-radius: 50%;
+  padding: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  border: 4px solid rgba(255, 255, 255, 0.2);
+  object-fit: contain;
+}
+
+/* Main Content Area */
+.student-home-main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  padding: 4rem 2rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  z-index: 20;
+}
+
+/* Modern Cards with Enhanced Borders */
+.student-home-card {
+  background: white;
+  border-radius: 24px;
+  padding: 3rem 2rem;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  border: var(--border-width) solid var(--border-color);
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  min-height: 250px;
+}
+
+/* Gradient Top Border/Accent */
+.student-home-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.student-home-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+.student-home-card:hover::after {
+  transform: scaleX(1);
+}
+
+.student-home-card h2 {
+  font-size: 1.75rem;
+  color: #1e293b;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.student-home-card:hover h2 {
+  color: var(--primary-color);
+}
+
+.student-home-card p {
+  color: #64748b;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 85%;
+}
+
+/* Links inside cards */
+.student-home-card a {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+}
+
+/* Footer styling */
+.student-home-footer {
+  background-color: #0f172a;
+  text-align: center;
+  padding: 2.5rem;
+  margin-top: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.student-home-footer p {
+  color: #94a3b8;
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .student-hero {
+    padding: 60px 20px 80px;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+  }
+
+  .student-hero h1 {
+    font-size: 2rem;
+  }
+
+  .student-home-main {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.5rem;
+    margin-top: -30px;
+  }
+
+  .student-home-card {
+    min-height: 200px;
+    padding: 2rem;
+  }
+}

@@ -1,0 +1,53 @@
+/* UserHome.css */
+.user-home-container {
+  max-width: 500px;
+  margin: 10vh auto;
+  padding: 3rem 2rem;
+  background: var(--surface-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.user-home-container h1 {
+  color: var(--primary-color);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  letter-spacing: -0.5px;
+}
+
+.user-home-container img.college-logo {
+  width: 140px;
+  height: auto;
+  margin-bottom: 2rem;
+  border-radius: 50%;
+  padding: 10px;
+  background: white;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.user-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Ensure buttons take full width of the container/actions div */
+.user-actions .btn {
+  width: 100%;
+  border-radius: var(--radius-full);
+  font-size: 1.1rem;
+  padding: 0.875rem 2rem;
+}
+
+@media (max-width: 600px) {
+  .user-home-container {
+    margin: 20px;
+    width: calc(100% - 40px);
+    padding: 24px;
+  }
+}

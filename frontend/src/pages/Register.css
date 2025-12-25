@@ -1,0 +1,97 @@
+/* Register.css - Enhanced Professional Style */
+.register-container {
+  max-width: 450px;
+  margin: 6vh auto;
+  padding: 40px;
+  background: var(--surface-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  border: var(--border-width) solid var(--border-color);
+}
+
+.register-container h2 {
+  color: var(--text-primary);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+.register-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Inputs scoped to container */
+.register-container input {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  background-color: var(--surface-color);
+  color: var(--text-primary);
+  transition: all var(--transition-fast);
+}
+
+.register-container input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+  outline: none;
+}
+
+.register-container button {
+  background: var(--primary-color);
+  color: #ffffff;
+  border: var(--border-width) solid var(--primary-dark);
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 700;
+  transition: all var(--transition-fast);
+  margin-top: 0.5rem;
+  box-shadow: var(--shadow-md);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.register-container button:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-darker);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.register-container .message {
+  margin-top: 1rem;
+  font-weight: 500;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.success-message {
+  color: var(--success-color);
+  background: #ecfdf5;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid #d1fae5;
+}
+
+.error-message {
+  color: var(--error-color);
+  background: #fef2f2;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid #fee2e2;
+}
+
+@media (max-width: 600px) {
+  .register-container {
+    margin: 20px;
+    padding: 24px;
+    width: calc(100% - 40px);
+  }
+}
